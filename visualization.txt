@@ -1,0 +1,102 @@
+5W1H untuk Analisis Dataset COVID-19
+1️⃣ WHAT — Apa yang ingin dianalisis?
+Pertanyaan utama:
+Apa tren kasus COVID dari waktu ke waktu?
+Apa tren kematian?
+Berapa tingkat fatality (CFR)?
+Berapa progress vaksinasi tiap negara?
+Apa hubungan vaksinasi dengan penurunan kasus/kematian?
+Negara mana yang paling terdampak?
+Dari sini lahir beberapa analisis:
+Trendline kasus
+Trendline kematian
+Growth rate
+Case Fatality Rate (CFR)
+Vaccine Progress
+Before-After Vaksinasi
+
+2️⃣ WHEN — Kapan analisisnya dilakukan?
+Mengacu pada kolom tanggal:
+Per hari (daily)
+Per minggu (weekly)
+Per bulan (monthly)
+Before vs after vaksin (misal sebelum Maret 2021 vs setelahnya)
+Contoh analisis:
+Monthly cases trend
+Peak COVID per negara
+Impact vaksin sebelum/ sesudah
+
+3️⃣ WHERE — Di mana kejadiannya?
+Dataset kamu punya:
+location
+continent
+Jadi analisis bisa:
+Per negara
+Per benua
+Per dunia (global)
+
+Contoh:
+Negara dengan kematian tertinggi
+Kontinen dengan vaksinasi tertinggi
+
+4️⃣ WHO — Siapa yang terdampak?
+Dataset tidak punya data per usia, tapi punya:
+population
+population density
+GDP per capita
+human development index
+median age
+Jadi bisa buat analisis kaya:
+Negara dengan penduduk padat apakah kena kasus lebih tinggi?
+Hubungan GDP per capita dan tingkat vaksinasi
+Negara dengan median age tinggi → death rate tinggi?
+
+5️⃣ WHY — Kenapa hal itu terjadi?
+Ini masuk analisis hubungan antar variabel:
+Kenapa negara A death rate-nya tinggi?
+→ Cek vaksinasi rendah? Median age tinggi?
+Kenapa kasus naik di bulan tertentu?
+→ Cek reproduction_rate (R rate)
+
+6️⃣ HOW — Bagaimana cara menganalisisnya?
+
+Jawaban:
+SQL Query
+Statistik dasar
+Visualisasi (dashboard)
+Perbandingan sebelum/sesudah
+Join table deaths + vaccinations
+
+Dari semua itu, inilah ANALISIS WAJIB yang biasanya ditanya di project COVID-19
+✅ 1. Tren Kasus Global/Negara
+Kasus naik atau turun?
+Peak-nya kapan?
+
+✅ 2. Tren Kematian
+CFR (Case Fatality Rate)
+Death rate per million
+
+✅ 3. Vaksinasi
+Cakupan vaksinasi per negara
+Korelasi vaksinasi vs penurunan kasus
+
+✅ 4. Ranking Negara
+Total cases highest
+Total deaths highest
+Vaccination highest
+
+✅ 5. Hubungan Variabel
+GDP per capita vs vaccination
+Population density vs total cases
+
+✅ 6. Timeline
+Before & after vaccination rollout
+
+Top 10 negara
+Monthly trend
+Global summary
+CFR
+Reproduction rate effect
+Vaksinasi per benua
+Correlation analyses
+Summary table khusus Looker
